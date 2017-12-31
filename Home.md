@@ -1,1 +1,2 @@
-Welcome to the CAD wiki!
+Welcom to the Wiki of the CAD Data project of FRANCOR.
+
